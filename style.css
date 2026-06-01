@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f9;
+    font-family: sans-serif;
+    margin: 0;
+  }
+  .tarjeta-turistica {
+    max-width: 400px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+  figcaption {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: small;
+    color: #333333;
+    padding: 8px;
+  }
+  .tarjeta-boton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+  }
+  .tarjeta-boton:hover {
+    background-color: #0056b3;
+  }
